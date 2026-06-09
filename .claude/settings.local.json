@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:\\\\Users\\\\USER\\\\Downloads\\\\Claude Skills\" 2>&1)",
+      "Read(//c/Users/USER/Downloads/Claude Skills/**)",
+      "WebSearch",
+      "Bash(Get-Content \"C:\\\\Users\\\\USER\\\\Downloads\\\\Claude Skills\\\\researcher\\\\SKILL.md\" -Raw)"
+    ]
+  }
+}
